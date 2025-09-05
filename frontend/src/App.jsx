@@ -18,7 +18,7 @@ function App() {
   const sub = async () => {
     try {
       const response = await axios.get(
-        `http://localhost:3000/login?username=${user}&password=${pass}`
+        `https://weblogin-p.onrender.com/login?username=${user}&password=${pass}`
       );
       setData(response.data); // ✅ store response
       console.log(response.data);
